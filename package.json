@@ -1,0 +1,13 @@
+{
+  "name": "smartfridge",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "npm install --prefix server && npm install --prefix client && npm run build --prefix client",
+    "start": "node server/server.js",
+    "dev:server": "node server/server.js",
+    "dev:client": "npm run dev --prefix client",
+    "test": "npm test --prefix server",
+    "test:security": "npm run test:security --prefix server"
+  }
+}
